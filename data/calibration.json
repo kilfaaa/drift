@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-10-24",
-   "pct": 0,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-10-25",
    "pct": 0,
    "wet": false,
@@ -237,31 +231,37 @@
    "pct": 93,
    "wet": true,
    "src": "era5"
+  },
+  {
+   "date": "2026-11-23",
+   "pct": 46,
+   "wet": true,
+   "src": "era5"
   }
  ],
  "verified": {
   "n": 27,
   "hits": 24,
-  "days": 31,
+  "days": 32,
   "spot": 1
  },
  "spots": {
   "krasnaya": {
    "weights": {
-    "Open-Meteo": 1.84,
-    "ECMWF": 1.84,
-    "ECMWF AIFS": 1.53,
-    "ICON": 1.81,
-    "ICON-EU": 1.81,
-    "GFS": 1.84,
-    "UKMO": 1.6,
-    "GEM": 1.6
+    "Open-Meteo": 1.83,
+    "ECMWF": 1.85,
+    "ECMWF AIFS": 1.55,
+    "ICON": 1.8,
+    "ICON-EU": 1.8,
+    "GFS": 1.85,
+    "UKMO": 1.62,
+    "GEM": 1.65
    },
    "models": {
     "Open-Meteo": {
      "n": 366,
-     "acc": 0.877,
-     "bs": 0.123
+     "acc": 0.874,
+     "bs": 0.1257
     },
     "ECMWF": {
      "n": 366,
@@ -275,13 +275,13 @@
     },
     "ICON": {
      "n": 366,
-     "acc": 0.874,
-     "bs": 0.1257
+     "acc": 0.872,
+     "bs": 0.1284
     },
     "ICON-EU": {
      "n": 366,
-     "acc": 0.874,
-     "bs": 0.1257
+     "acc": 0.872,
+     "bs": 0.1284
     },
     "GFS": {
      "n": 366,
@@ -295,15 +295,15 @@
     },
     "GEM": {
      "n": 366,
-     "acc": 0.852,
-     "bs": 0.1475
+     "acc": 0.855,
+     "bs": 0.1448
     }
    },
-   "base_rate": 0.303,
-   "calibrated": "2026-11-21",
+   "base_rate": 0.311,
+   "calibrated": "2026-11-29",
    "period": [
-    "2025-11-14",
-    "2026-11-14"
+    "2025-11-22",
+    "2026-11-22"
    ],
    "journal": [
     {
@@ -461,12 +461,18 @@
      "pct": 71,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-23",
+     "pct": 46,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
     "n": 22,
     "hits": 20,
-    "days": 26,
+    "days": 27,
     "spot": 0
    }
   },
@@ -625,12 +631,18 @@
      "pct": 86,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-23",
+     "pct": 44,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
     "n": 12,
     "hits": 12,
-    "days": 16,
+    "days": 17,
     "spot": 0
    }
   },
@@ -783,12 +795,18 @@
      "pct": 91,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-23",
+     "pct": 39,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
     "n": 14,
     "hits": 14,
-    "days": 15,
+    "days": 16,
     "spot": 0
    }
   }
