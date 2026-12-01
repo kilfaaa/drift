@@ -1,19 +1,19 @@
 {
  "weights": {
-  "Open-Meteo": 1.58,
+  "Open-Meteo": 1.52,
   "ECMWF": 1.6,
-  "ECMWF AIFS": 1.52,
-  "ICON": 1.6,
-  "ICON-EU": 1.6,
-  "GFS": 1.58,
-  "UKMO": 1.58,
-  "GEM": 1.36
+  "ECMWF AIFS": 1.54,
+  "ICON": 1.54,
+  "ICON-EU": 1.54,
+  "GFS": 1.54,
+  "UKMO": 1.6,
+  "GEM": 1.34
  },
  "models": {
   "Open-Meteo": {
    "n": 366,
-   "acc": 0.855,
-   "bs": 0.1448
+   "acc": 0.844,
+   "bs": 0.1557
   },
   "ECMWF": {
    "n": 366,
@@ -22,48 +22,42 @@
   },
   "ECMWF AIFS": {
    "n": 366,
-   "acc": 0.85,
-   "bs": 0.1503
+   "acc": 0.847,
+   "bs": 0.153
   },
   "ICON": {
    "n": 366,
-   "acc": 0.858,
-   "bs": 0.1421
+   "acc": 0.847,
+   "bs": 0.153
   },
   "ICON-EU": {
    "n": 366,
-   "acc": 0.858,
-   "bs": 0.1421
+   "acc": 0.847,
+   "bs": 0.153
   },
   "GFS": {
    "n": 366,
-   "acc": 0.855,
-   "bs": 0.1448
+   "acc": 0.847,
+   "bs": 0.153
   },
   "UKMO": {
    "n": 366,
-   "acc": 0.855,
-   "bs": 0.1448
+   "acc": 0.852,
+   "bs": 0.1475
   },
   "GEM": {
    "n": 366,
-   "acc": 0.833,
-   "bs": 0.1667
+   "acc": 0.825,
+   "bs": 0.1749
   }
  },
- "base_rate": 0.284,
- "calibrated": "2026-11-24",
+ "base_rate": 0.301,
+ "calibrated": "2026-12-02",
  "period": [
-  "2025-11-17",
-  "2026-11-17"
+  "2025-11-25",
+  "2026-11-25"
  ],
  "journal": [
-  {
-   "date": "2026-10-27",
-   "pct": 0,
-   "wet": false,
-   "src": "era5"
-  },
   {
    "date": "2026-10-28",
    "pct": 0,
@@ -237,12 +231,18 @@
    "pct": 51,
    "wet": true,
    "src": "era5"
+  },
+  {
+   "date": "2026-11-26",
+   "pct": 1,
+   "wet": false,
+   "src": "era5"
   }
  ],
  "verified": {
-  "n": 28,
-  "hits": 25,
-  "days": 34,
+  "n": 29,
+  "hits": 26,
+  "days": 35,
   "spot": 1
  },
  "spots": {
@@ -479,14 +479,21 @@
      "pct": 15,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-26",
+     "pct": 2,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 24,
-    "hits": 21,
-    "days": 29,
+    "n": 25,
+    "hits": 22,
+    "days": 30,
     "spot": 0
-   }
+   },
+   "ens_share": 0.9
   },
   "mega": {
    "weights": {
@@ -661,31 +668,37 @@
      "pct": 13,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-26",
+     "pct": 2,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 14,
-    "hits": 14,
-    "days": 19,
+    "n": 15,
+    "hits": 15,
+    "days": 20,
     "spot": 0
    }
   },
   "stk": {
    "weights": {
-    "Open-Meteo": 1.64,
-    "ECMWF": 1.79,
-    "ECMWF AIFS": 1.61,
-    "ICON": 1.66,
-    "ICON-EU": 1.66,
-    "GFS": 1.74,
-    "UKMO": 1.61,
-    "GEM": 1.79
+    "Open-Meteo": 1.65,
+    "ECMWF": 1.72,
+    "ECMWF AIFS": 1.62,
+    "ICON": 1.67,
+    "ICON-EU": 1.67,
+    "GFS": 1.72,
+    "UKMO": 1.6,
+    "GEM": 1.72
    },
    "models": {
     "Open-Meteo": {
      "n": 366,
-     "acc": 0.855,
-     "bs": 0.1448
+     "acc": 0.852,
+     "bs": 0.1475
     },
     "ECMWF": {
      "n": 366,
@@ -694,40 +707,40 @@
     },
     "ECMWF AIFS": {
      "n": 366,
-     "acc": 0.852,
-     "bs": 0.1475
+     "acc": 0.85,
+     "bs": 0.1503
     },
     "ICON": {
      "n": 366,
-     "acc": 0.858,
-     "bs": 0.1421
+     "acc": 0.855,
+     "bs": 0.1448
     },
     "ICON-EU": {
      "n": 366,
-     "acc": 0.858,
-     "bs": 0.1421
+     "acc": 0.855,
+     "bs": 0.1448
     },
     "GFS": {
      "n": 366,
-     "acc": 0.866,
-     "bs": 0.1339
+     "acc": 0.861,
+     "bs": 0.1393
     },
     "UKMO": {
      "n": 366,
-     "acc": 0.852,
-     "bs": 0.1475
+     "acc": 0.847,
+     "bs": 0.153
     },
     "GEM": {
      "n": 366,
-     "acc": 0.872,
-     "bs": 0.1284
+     "acc": 0.861,
+     "bs": 0.1393
     }
    },
-   "base_rate": 0.306,
-   "calibrated": "2026-11-24",
+   "base_rate": 0.322,
+   "calibrated": "2026-12-02",
    "period": [
-    "2025-11-17",
-    "2026-11-17"
+    "2025-11-25",
+    "2026-11-25"
    ],
    "journal": [
     {
@@ -837,12 +850,18 @@
      "pct": 36,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-26",
+     "pct": 5,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 15,
-    "hits": 15,
-    "days": 18,
+    "n": 16,
+    "hits": 16,
+    "days": 19,
     "spot": 0
    }
   }
