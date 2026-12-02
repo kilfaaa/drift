@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-10-28",
-   "pct": 0,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-10-29",
    "pct": 7,
    "wet": false,
@@ -237,12 +231,18 @@
    "pct": 1,
    "wet": false,
    "src": "era5"
+  },
+  {
+   "date": "2026-11-27",
+   "pct": 86,
+   "wet": true,
+   "src": "era5"
   }
  ],
  "verified": {
-  "n": 29,
-  "hits": 26,
-  "days": 35,
+  "n": 30,
+  "hits": 27,
+  "days": 36,
   "spot": 1
  },
  "spots": {
@@ -306,12 +306,6 @@
     "2026-11-22"
    ],
    "journal": [
-    {
-     "date": "2026-10-28",
-     "pct": 0,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-10-29",
      "pct": 31,
@@ -485,12 +479,18 @@
      "pct": 2,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-27",
+     "pct": 68,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 25,
+    "n": 26,
     "hits": 22,
-    "days": 30,
+    "days": 31,
     "spot": 0
    },
    "ens_share": 0.9
@@ -674,12 +674,18 @@
      "pct": 2,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-27",
+     "pct": 59,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
     "n": 15,
     "hits": 15,
-    "days": 20,
+    "days": 21,
     "spot": 0
    }
   },
@@ -856,12 +862,18 @@
      "pct": 5,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-11-27",
+     "pct": 57,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
     "n": 16,
     "hits": 16,
-    "days": 19,
+    "days": 20,
     "spot": 0
    }
   }
