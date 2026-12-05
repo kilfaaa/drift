@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:37+03:00",
+ "generated": "2026-12-06T01:37+03:00",
  "spot": "stk",
  "evenings": [
   {
@@ -96,7 +96,7 @@
    "rain_in": 1.571,
    "t_min": -0.6,
    "s_min": -0.3,
-   "w_max": 3.0,
+   "w_max": 2.82,
    "status": "snow",
    "snow": true,
    "ice": false,

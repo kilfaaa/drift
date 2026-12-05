@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:37+03:00",
+ "generated": "2026-12-06T01:37+03:00",
  "spot": "medvedovka",
  "evenings": [
   {
@@ -94,9 +94,9 @@
    "e_all": 143,
    "water": 2.023,
    "rain_in": 1.253,
-   "t_min": -0.4,
-   "s_min": -0.6,
-   "w_max": 1.89,
+   "t_min": -0.6,
+   "s_min": -0.7,
+   "w_max": 1.78,
    "status": "snow",
    "snow": true,
    "ice": false,

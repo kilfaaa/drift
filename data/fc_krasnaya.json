@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:37+03:00",
+ "generated": "2026-12-06T01:37+03:00",
  "spot": "krasnaya",
  "evenings": [
   {
@@ -96,7 +96,7 @@
    "rain_in": 1.525,
    "t_min": -0.1,
    "s_min": -0.4,
-   "w_max": 1.94,
+   "w_max": 1.75,
    "status": "snow",
    "snow": true,
    "ice": false,
