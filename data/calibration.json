@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-11-03",
-   "pct": 17,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-11-04",
    "pct": 99,
    "wet": false,
@@ -237,12 +231,18 @@
    "pct": 0,
    "wet": false,
    "src": "era5"
+  },
+  {
+   "date": "2026-12-03",
+   "pct": 2,
+   "wet": false,
+   "src": "era5"
   }
  ],
  "verified": {
-  "n": 35,
-  "hits": 32,
-  "days": 41,
+  "n": 36,
+  "hits": 33,
+  "days": 42,
   "spot": 1
  },
  "spots": {
@@ -306,12 +306,6 @@
     "2026-11-30"
    ],
    "journal": [
-    {
-     "date": "2026-11-03",
-     "pct": 10,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-04",
      "pct": 100,
@@ -485,52 +479,58 @@
      "pct": 0,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-03",
+     "pct": 5,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 31,
-    "hits": 27,
-    "days": 36,
+    "n": 32,
+    "hits": 28,
+    "days": 37,
     "spot": 0
    },
    "ens_share": 0.9
   },
   "mega": {
    "weights": {
-    "Open-Meteo": 1.56,
-    "ECMWF": 1.71,
-    "ECMWF AIFS": 1.35,
-    "ICON": 1.53,
-    "ICON-EU": 1.53,
-    "GFS": 1.48,
-    "UKMO": 1.71,
-    "GEM": 1.2
+    "Open-Meteo": 1.62,
+    "ECMWF": 1.72,
+    "ECMWF AIFS": 1.41,
+    "ICON": 1.62,
+    "ICON-EU": 1.62,
+    "GFS": 1.49,
+    "UKMO": 1.72,
+    "GEM": 1.26
    },
    "models": {
     "Open-Meteo": {
      "n": 366,
-     "acc": 0.847,
-     "bs": 0.153
+     "acc": 0.852,
+     "bs": 0.1475
     },
     "ECMWF": {
      "n": 366,
-     "acc": 0.929,
-     "bs": 0.071
+     "acc": 0.937,
+     "bs": 0.0628
     },
     "ECMWF AIFS": {
      "n": 366,
-     "acc": 0.825,
-     "bs": 0.1749
+     "acc": 0.831,
+     "bs": 0.1694
     },
     "ICON": {
      "n": 366,
-     "acc": 0.844,
-     "bs": 0.1557
+     "acc": 0.852,
+     "bs": 0.1475
     },
     "ICON-EU": {
      "n": 366,
-     "acc": 0.844,
-     "bs": 0.1557
+     "acc": 0.852,
+     "bs": 0.1475
     },
     "GFS": {
      "n": 366,
@@ -544,15 +544,15 @@
     },
     "GEM": {
      "n": 366,
-     "acc": 0.809,
-     "bs": 0.1913
+     "acc": 0.814,
+     "bs": 0.1858
     }
    },
-   "base_rate": 0.306,
-   "calibrated": "2026-12-01",
+   "base_rate": 0.309,
+   "calibrated": "2026-12-09",
    "period": [
-    "2025-11-24",
-    "2026-11-24"
+    "2025-12-02",
+    "2026-12-02"
    ],
    "journal": [
     {
@@ -710,12 +710,18 @@
      "pct": 0,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-03",
+     "pct": 7,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 20,
-    "hits": 20,
-    "days": 26,
+    "n": 21,
+    "hits": 21,
+    "days": 27,
     "spot": 0
    }
   },
@@ -928,12 +934,18 @@
      "pct": 0,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-03",
+     "pct": 0,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 21,
-    "hits": 21,
-    "days": 25,
+    "n": 22,
+    "hits": 22,
+    "days": 26,
     "spot": 0
    }
   }
