@@ -137,6 +137,11 @@
    "date": "2026-11-27",
    "kind": "truth",
    "spot": "medvedovka"
+  },
+  "5251718321140671702": {
+   "date": "2026-12-11",
+   "kind": "weather",
+   "spot": "mega"
   }
  },
  "joke_n": 8,
@@ -165,5 +170,5 @@
   "2026-11-27"
  ],
  "heads_up": "2026-12-11",
- "winter_note": "2026-12-09-medvedovka"
+ "winter_note": "2026-12-11-medvedovka"
 }
