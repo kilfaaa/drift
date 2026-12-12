@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T03:07",
+ "at": "2026-12-12T03:37",
  "updates": [],
  "mode": "auto",
  "slot": "collect",
@@ -12,6 +12,6 @@
  "evenings_mega": 14,
  "evenings_stk": 14,
  "det": 8,
- "ens": 0,
+ "ens": 4,
  "errors": []
 }
