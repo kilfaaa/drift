@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-11-10",
-   "pct": 6,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-11-11",
    "pct": 52,
    "wet": false,
@@ -237,12 +231,18 @@
    "pct": 100,
    "wet": true,
    "src": "era5"
+  },
+  {
+   "date": "2026-12-10",
+   "pct": 47,
+   "wet": false,
+   "src": "era5"
   }
  ],
  "verified": {
   "n": 41,
   "hits": 38,
-  "days": 48,
+  "days": 49,
   "spot": 1
  },
  "spots": {
@@ -306,12 +306,6 @@
     "2026-12-08"
    ],
    "journal": [
-    {
-     "date": "2026-11-10",
-     "pct": 15,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-11",
      "pct": 34,
@@ -485,12 +479,18 @@
      "pct": 100,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-10",
+     "pct": 64,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 38,
+    "n": 39,
     "hits": 33,
-    "days": 43,
+    "days": 44,
     "spot": 0
    },
    "ens_share": 0.9
@@ -555,12 +555,6 @@
     "2026-12-02"
    ],
    "journal": [
-    {
-     "date": "2026-11-10",
-     "pct": 21,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-11",
      "pct": 30,
@@ -734,15 +728,21 @@
      "pct": 100,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-10",
+     "pct": 13,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 26,
-    "hits": 26,
-    "days": 33,
+    "n": 27,
+    "hits": 27,
+    "days": 34,
     "spot": 0
    },
-   "ens_share": 0.35
+   "ens_share": 0.3
   },
   "stk": {
    "weights": {
@@ -804,12 +804,6 @@
     "2026-12-03"
    ],
    "journal": [
-    {
-     "date": "2026-11-10",
-     "pct": 6,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-11",
      "pct": 15,
@@ -983,12 +977,18 @@
      "pct": 100,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-10",
+     "pct": 74,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 27,
-    "hits": 27,
-    "days": 32,
+    "n": 28,
+    "hits": 28,
+    "days": 33,
     "spot": 0
    },
    "ens_share": 0.8
