@@ -1,0 +1,220 @@
+.drift-journal,
+.drift-story-page {
+  --drift-bg: #0b0c0e;
+  --drift-panel: #111317;
+  --drift-line: #303238;
+  --drift-ink: #ececea;
+  --drift-muted: #a9acb2;
+  --drift-accent: #e9c27b;
+  font-family: Manrope, system-ui, sans-serif;
+  color: var(--drift-ink);
+}
+
+.drift-journal {
+  max-width: 960px;
+  margin: 72px auto 0;
+  padding-bottom: max(28px, env(safe-area-inset-bottom));
+  scroll-margin-top: 20px;
+}
+
+.drift-journal__header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--drift-line);
+  margin-bottom: 18px;
+}
+
+.drift-journal__header h2,
+.drift-card h3,
+.drift-story h1,
+.drift-story h2 {
+  font-family: inherit;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.drift-journal__header h2 {
+  font-size: clamp(32px, 6vw, 62px);
+  text-transform: none;
+}
+
+.drift-journal__header p {
+  margin: 10px 0 0;
+  color: var(--drift-muted);
+}
+
+.drift-journal__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.drift-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  background: var(--drift-panel);
+  border: 1px solid var(--drift-line);
+  text-decoration: none;
+}
+
+.drift-card:hover,
+.drift-card:focus-visible {
+  border-color: var(--drift-accent);
+}
+
+.drift-card img,
+.drift-story figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--drift-panel);
+}
+
+.drift-card__body {
+  position: relative;
+  padding: 18px 36px 20px 16px;
+  border-top: 1px solid var(--drift-line);
+}
+
+.drift-kicker {
+  margin: 0;
+  color: var(--drift-accent);
+  font-size: .73rem;
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.drift-card h3 {
+  margin: 7px 0;
+  font-size: clamp(22px, 2.8vw, 29px);
+}
+
+.drift-card__body > p:last-of-type {
+  margin: 0;
+  color: var(--drift-muted);
+  font-size: .875rem;
+}
+
+.drift-card__arrow {
+  position: absolute;
+  top: 16px;
+  right: 14px;
+  color: var(--drift-accent);
+}
+
+.drift-story-page {
+  margin: 0;
+  background: var(--drift-bg);
+  color-scheme: dark;
+  line-height: 1.65;
+}
+
+.drift-story {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: clamp(24px, 6vw, 64px) max(16px, env(safe-area-inset-right)) 60px max(16px, env(safe-area-inset-left));
+}
+
+.drift-story a {
+  color: var(--drift-accent);
+  text-underline-offset: .22em;
+}
+
+.drift-story a:focus-visible {
+  outline: 2px solid var(--drift-accent);
+  outline-offset: 4px;
+}
+
+.drift-story header {
+  margin-block: clamp(30px, 6vw, 58px) 25px;
+}
+
+.drift-story h1 {
+  margin: 8px 0 15px;
+  font-size: clamp(37px, 8vw, 88px);
+}
+
+.drift-story__lead {
+  max-width: 60ch;
+  margin: 0;
+  font-size: clamp(17px, 2.8vw, 23px);
+  line-height: 1.5;
+  color: var(--drift-muted);
+}
+
+.drift-story figure {
+  margin: 0;
+}
+
+.drift-story figure img {
+  aspect-ratio: 3 / 2;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+.drift-story figcaption {
+  margin-top: 8px;
+  color: var(--drift-muted);
+  font-size: .8rem;
+}
+
+.drift-story__copy {
+  max-width: 680px;
+  margin: 36px auto 0;
+  font-size: 1.0625rem;
+}
+
+.drift-story h2 {
+  margin: 32px 0 14px;
+  font-size: clamp(24px, 4vw, 32px);
+}
+
+.drift-story__specs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding: 16px 0;
+  margin: 20px 0;
+  border-block: 1px solid var(--drift-line);
+}
+
+.drift-story__specs dt {
+  color: var(--drift-muted);
+  font-size: .8rem;
+}
+
+.drift-story__specs dd {
+  margin: 3px 0 0;
+  line-height: 1.35;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.drift-story__sources {
+  padding-left: 1.2em;
+}
+
+.drift-story__sources li + li {
+  margin-top: 6px;
+}
+
+.drift-story__next {
+  margin-top: 35px;
+  padding-top: 16px;
+  border-top: 1px solid var(--drift-line);
+}
+
+@media (max-width: 640px) {
+  .drift-journal {
+    margin-top: 48px;
+  }
+
+  .drift-journal__grid {
+    grid-template-columns: 1fr;
+  }
+}
