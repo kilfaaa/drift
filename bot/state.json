@@ -157,12 +157,17 @@
    "date": "2026-12-15",
    "kind": "truth",
    "spot": "mega"
+  },
+  "5264918121440876230": {
+   "date": "2026-12-16",
+   "kind": "weather",
+   "spot": "mega"
   }
  },
  "joke_n": 8,
  "joke_rot": 65,
  "joke_win": "2026-11-15-2",
- "fc_at": "2026-12-16T12:07+03:00",
+ "fc_at": "2026-12-16T13:07+03:00",
  "logged_spots": {
   "medvedovka": "2026-12-16",
   "krasnaya": "2026-12-16",
