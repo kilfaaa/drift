@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-11-11",
-   "pct": 52,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-11-12",
    "pct": 97,
    "wet": true,
@@ -237,12 +231,18 @@
    "pct": 47,
    "wet": false,
    "src": "era5"
+  },
+  {
+   "date": "2026-12-11",
+   "pct": 70,
+   "wet": true,
+   "src": "era5"
   }
  ],
  "verified": {
-  "n": 41,
-  "hits": 38,
-  "days": 49,
+  "n": 42,
+  "hits": 39,
+  "days": 50,
   "spot": 1
  },
  "spots": {
@@ -306,12 +306,6 @@
     "2026-12-08"
    ],
    "journal": [
-    {
-     "date": "2026-11-11",
-     "pct": 34,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-12",
      "pct": 74,
@@ -485,25 +479,31 @@
      "pct": 64,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-11",
+     "pct": 90,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 39,
-    "hits": 33,
-    "days": 44,
+    "n": 40,
+    "hits": 34,
+    "days": 45,
     "spot": 0
    },
    "ens_share": 0.9
   },
   "mega": {
    "weights": {
-    "Open-Meteo": 1.62,
-    "ECMWF": 1.72,
-    "ECMWF AIFS": 1.41,
-    "ICON": 1.62,
-    "ICON-EU": 1.62,
-    "GFS": 1.49,
-    "UKMO": 1.72,
+    "Open-Meteo": 1.64,
+    "ECMWF": 1.74,
+    "ECMWF AIFS": 1.44,
+    "ICON": 1.64,
+    "ICON-EU": 1.64,
+    "GFS": 1.54,
+    "UKMO": 1.74,
     "GEM": 1.26
    },
    "models": {
@@ -514,8 +514,8 @@
     },
     "ECMWF": {
      "n": 366,
-     "acc": 0.937,
-     "bs": 0.0628
+     "acc": 0.934,
+     "bs": 0.0656
     },
     "ECMWF AIFS": {
      "n": 366,
@@ -534,8 +534,8 @@
     },
     "GFS": {
      "n": 366,
-     "acc": 0.839,
-     "bs": 0.1612
+     "acc": 0.842,
+     "bs": 0.1585
     },
     "UKMO": {
      "n": 366,
@@ -544,23 +544,17 @@
     },
     "GEM": {
      "n": 366,
-     "acc": 0.814,
-     "bs": 0.1858
+     "acc": 0.811,
+     "bs": 0.1885
     }
    },
-   "base_rate": 0.309,
-   "calibrated": "2026-12-09",
+   "base_rate": 0.317,
+   "calibrated": "2026-12-17",
    "period": [
-    "2025-12-02",
-    "2026-12-02"
+    "2025-12-10",
+    "2026-12-10"
    ],
    "journal": [
-    {
-     "date": "2026-11-11",
-     "pct": 30,
-     "wet": true,
-     "src": "era5"
-    },
     {
      "date": "2026-11-12",
      "pct": 71,
@@ -734,12 +728,18 @@
      "pct": 13,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-11",
+     "pct": 90,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 27,
-    "hits": 27,
-    "days": 34,
+    "n": 28,
+    "hits": 28,
+    "days": 35,
     "spot": 0
    },
    "ens_share": 0.3
@@ -804,12 +804,6 @@
     "2026-12-03"
    ],
    "journal": [
-    {
-     "date": "2026-11-11",
-     "pct": 15,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-12",
      "pct": 84,
@@ -983,12 +977,18 @@
      "pct": 74,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-11",
+     "pct": 96,
+     "wet": true,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 28,
-    "hits": 28,
-    "days": 33,
+    "n": 29,
+    "hits": 29,
+    "days": 34,
     "spot": 0
    },
    "ens_share": 0.8
