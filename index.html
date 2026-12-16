@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="journal/journal.css">
 <style>
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 /* Layout: strict single column on near-black. Spot photo as the only image-led moment; everything else is hairlines, condensed caps and mono numbers. */
@@ -410,6 +411,47 @@ body.locked{padding-bottom:0}
   </section>
 </main>
 
+<section class="drift-journal" id="drift-journal" aria-labelledby="drift-journal-title">
+  <header class="drift-journal__header">
+    <h2 id="drift-journal-title">Японский дрифт 90-х</h2>
+    <p>Три пилота и три машины из эпохи до D1 Grand Prix.</p>
+  </header>
+  <div class="drift-journal__grid">
+    <article>
+      <a class="drift-card" href="journal/keiichi-tsuchiya.html" aria-labelledby="drift-tsuchiya">
+        <img src="journal/images/trueno-ae86.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Белая Toyota Sprinter Trueno AE86 с чёрными порогами">
+        <div class="drift-card__body">
+          <p class="drift-kicker">Toyota Sprinter Trueno AE86</p>
+          <h3 id="drift-tsuchiya">Кэйити Цутия</h3>
+          <p>Drift King, его личная Trueno и победа в Ле-Мане.</p>
+          <span class="drift-card__arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    </article>
+    <article>
+      <a class="drift-card" href="journal/manabu-orido.html" aria-labelledby="drift-orido">
+        <img src="journal/images/nissan-180sx.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Красный Nissan 180SX с закрытыми подъёмными фарами">
+        <div class="drift-card__body">
+          <p class="drift-kicker">Nissan 180SX RS13</p>
+          <h3 id="drift-orido">Манабу Оридо</h3>
+          <p>Первый чемпион CARBOY и ранний Nissan 180SX.</p>
+          <span class="drift-card__arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    </article>
+    <article>
+      <a class="drift-card" href="journal/yasuyuki-kazama.html" aria-labelledby="drift-kazama">
+        <img src="journal/images/silvia-s14.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Серебристый Nissan Silvia S14 с ранней передней оптикой">
+        <div class="drift-card__body">
+          <p class="drift-kicker">Nissan Silvia S14</p>
+          <h3 id="drift-kazama">Ясуюки Кадзама</h3>
+          <p>Команда Kazama Juku и турнир для Silvia S14 в 1998-м.</p>
+          <span class="drift-card__arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    </article>
+  </div>
+</section>
 
 <script>
 (function(){
