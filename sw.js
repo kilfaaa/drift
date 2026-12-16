@@ -1,9 +1,9 @@
 /* Offline shell: network first, cache as fallback. Weather APIs are never cached here. */
-const CACHE = "medvedovka-v10";
+const CACHE = "medvedovka-v11";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "photos/spot.jpg", "icons/icon-192.png", "crew/vault.json", "data/calibration.json",
   "journal/journal.css", "journal/keiichi-tsuchiya.html", "journal/manabu-orido.html", "journal/yasuyuki-kazama.html",
-  "journal/images/trueno-ae86.jpg", "journal/images/nissan-180sx.jpg", "journal/images/silvia-s14.jpg"
+  "journal/images/keiichi-tsuchiya-2008.jpg", "journal/images/manabu-orido-2000.jpg"
 ];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));

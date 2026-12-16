@@ -61,6 +61,7 @@
 }
 
 .drift-card:hover,
+.drift-card:focus-within,
 .drift-card:focus-visible {
   border-color: var(--drift-accent);
 }
@@ -73,10 +74,23 @@
   background: var(--drift-panel);
 }
 
+.drift-card img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.drift-photo--tsuchiya,
+.drift-photo--orido {
+  object-position: center 35%;
+}
+
 .drift-card__body {
   position: relative;
+  flex: 1;
   padding: 18px 36px 20px 16px;
   border-top: 1px solid var(--drift-line);
+  color: inherit;
+  text-decoration: none;
 }
 
 .drift-kicker {
@@ -161,6 +175,10 @@
   margin-top: 8px;
   color: var(--drift-muted);
   font-size: .8rem;
+}
+
+.drift-story figcaption a {
+  color: var(--drift-accent);
 }
 
 .drift-story__copy {
