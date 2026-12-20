@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-11-15",
-   "pct": 3,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-11-16",
    "pct": 0,
    "wet": false,
@@ -237,12 +231,18 @@
    "pct": 62,
    "wet": false,
    "src": "era5"
+  },
+  {
+   "date": "2026-12-15",
+   "pct": 38,
+   "wet": false,
+   "src": "era5"
   }
  ],
  "verified": {
   "n": 45,
   "hits": 40,
-  "days": 53,
+  "days": 54,
   "spot": 1
  },
  "spots": {
@@ -306,12 +306,6 @@
     "2026-12-08"
    ],
    "journal": [
-    {
-     "date": "2026-11-15",
-     "pct": 1,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-16",
      "pct": 0,
@@ -485,15 +479,21 @@
      "pct": 65,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-15",
+     "pct": 38,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
     "n": 43,
     "hits": 36,
-    "days": 48,
+    "days": 49,
     "spot": 0
    },
-   "ens_share": 0.85
+   "ens_share": 0.9
   },
   "mega": {
    "weights": {
@@ -555,12 +555,6 @@
     "2026-12-10"
    ],
    "journal": [
-    {
-     "date": "2026-11-15",
-     "pct": 0,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-16",
      "pct": 0,
@@ -734,15 +728,21 @@
      "pct": 0,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-15",
+     "pct": 62,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 31,
+    "n": 32,
     "hits": 31,
-    "days": 38,
+    "days": 39,
     "spot": 0
    },
-   "ens_share": 0.35
+   "ens_share": 0.7
   },
   "stk": {
    "weights": {
@@ -804,12 +804,6 @@
     "2026-12-11"
    ],
    "journal": [
-    {
-     "date": "2026-11-15",
-     "pct": 0,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-16",
      "pct": 0,
@@ -983,16 +977,22 @@
      "pct": 92,
      "wet": true,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-15",
+     "pct": 25,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 31,
-    "hits": 31,
-    "days": 37,
+    "n": 32,
+    "hits": 32,
+    "days": 38,
     "spot": 0
    },
    "ens_share": 0.9
   }
  },
- "ens_share": 0.55
+ "ens_share": 0.5
 }
