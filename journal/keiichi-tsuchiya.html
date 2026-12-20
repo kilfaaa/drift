@@ -3,45 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0c0e">
+  <meta name="theme-color" content="#17181a">
   <meta name="description" content="Кэйити Цутия, его Toyota Sprinter Trueno AE86 и победа в классе GT2 в Ле-Мане 1995 года.">
   <title>Кэйити Цутия и Toyota AE86 · wetdrift</title>
   <link rel="icon" href="../icons/favicon-32.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Pinyon+Script&amp;display=swap">
   <link rel="stylesheet" href="journal.css">
 </head>
 <body class="drift-story-page">
   <main class="drift-story">
-    <a href="../#drift-journal">← Японский дрифт 90-х</a>
+    <nav class="story-nav" aria-label="Навигация по журналу">
+      <a class="section-tag" href="../#drift-journal"><span class="arrow" aria-hidden="true"></span> Журнал</a>
+      <a class="brand" href="../">wetdrift</a>
+      <span>01 / 03</span>
+    </nav>
     <article>
-      <header>
-        <p class="drift-kicker">Toyota Sprinter Trueno AE86</p>
-        <h1>Кэйити Цутия</h1>
-        <p class="drift-story__lead">Пока его имя становилось синонимом дрифта, сам Цутия выиграл свой класс в Ле-Мане. А машиной, по которой его узнавали, осталась белая Trueno.</p>
+      <header class="drift-story__header">
+        <div>
+          <p class="drift-kicker">Toyota Sprinter Trueno AE86</p>
+          <h1>Кэйити Цутия</h1>
+          <p class="drift-story__lead">Пока его имя становилось синонимом дрифта, сам Цутия выиграл свой класс в Ле-Мане. А машиной, по которой его узнавали, осталась белая Trueno.</p>
+        </div>
+        <div class="cover cover--ae86" aria-hidden="true">
+          <img src="../photos/ae86.jpg" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
+          <div class="cover-type"><span>AE86</span></div>
+          <span class="signature">Trueno</span>
+        </div>
       </header>
-      <figure>
-        <img class="drift-photo--tsuchiya" src="images/keiichi-tsuchiya-2008.jpg" width="1280" height="968" alt="Кэйити Цутия на этапе Super GT">
-        <figcaption>Кэйити Цутия на этапе Super GT в Фудзи, 2008 год. <a href="https://commons.wikimedia.org/wiki/File:Keiichi_Tsuchiya_2008_Super_GT.jpg">Фото Morio</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
-      </figure>
-      <div class="drift-story__copy">
-        <h2>Пилот по прозвищу Drift King</h2>
-        <p>В японских автомобильных видео Цутия сделал занос зрелищем, за которым хотелось следить. В 1995 году он проявил себя в совсем другой дисциплине. Вместе с Кунимицу Такахаси и Акирой Иидой он выиграл класс GT2 в дождевых «24 часах Ле-Мана» за рулём Honda NSX команды Kunimitsu.</p>
-        <h2>Машина, к которой он возвращался</h2>
-        <p>Личная трёхдверная Sprinter Trueno Цутии знакома зрителям Hot Version. У Trueno были подъёмные фары, у родственной Corolla Levin — открытая оптика. Штатный AE86 сочетал атмосферный мотор 4A-GEU и задний привод. Прозвище «хати-року» буквально означает «восемь-шесть».</p>
-        <dl class="drift-story__specs" aria-label="Заводская Toyota Sprinter Trueno AE86">
-          <div><dt>Кузов</dt><dd>AE86</dd></div>
-          <div><dt>Заводской мотор</dt><dd>4A-GEU · 1,6 л</dd></div>
-          <div><dt>Привод</dt><dd>Задний</dd></div>
-        </dl>
-        <p>Личная машина менялась с годами. В обзоре 2016 года у неё уже были 1,8-литровый мотор сборки TEC-ART’S, сближенные передачи и доработанная подвеска. Это поздняя версия той же Trueno, по которой видно, как долго Цутия продолжал развивать знакомое шасси.</p>
-        <h2>Источники</h2>
-        <ul class="drift-story__sources">
-          <li><a href="https://global.toyota/en/newsroom/toyota/36254910.html">Toyota Gazoo Racing · заводская AE86</a></li>
-          <li><a href="https://www.24h-lemans.com/en/news/20-years-ago-the-1995-24-hours-of-le-mans-video-20783">24 Heures du Mans · итоги гонки 1995 года</a></li>
-          <li><a href="https://www.motortrend.com/reviews/1608-1986-toyota-sprinter-trueno-original-gangsta">MotorTrend · личная Trueno Цутии</a></li>
-        </ul>
-        <nav class="drift-story__next" aria-label="Следующая статья"><a href="manabu-orido.html">Дальше · Манабу Оридо →</a></nav>
+      <div class="drift-story__content">
+        <figure>
+          <img class="drift-photo--tsuchiya" src="images/keiichi-tsuchiya-2008.jpg" width="1280" height="968" alt="Кэйити Цутия на этапе Super GT">
+          <figcaption>Кэйити Цутия на этапе Super GT в Фудзи, 2008 год. <a href="https://commons.wikimedia.org/wiki/File:Keiichi_Tsuchiya_2008_Super_GT.jpg">Фото Morio</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+        </figure>
+        <div class="drift-story__copy">
+          <h2>Пилот по прозвищу Drift King</h2>
+          <p>В японских автомобильных видео Цутия сделал занос зрелищем, за которым хотелось следить. В 1995 году он проявил себя в совсем другой дисциплине. Вместе с Кунимицу Такахаси и Акирой Иидой он выиграл класс GT2 в дождевых «24 часах Ле-Мана» за рулём Honda NSX команды Kunimitsu.</p>
+          <h2>Машина, к которой он возвращался</h2>
+          <p>Личная трёхдверная Sprinter Trueno Цутии знакома зрителям Hot Version. У Trueno были подъёмные фары, у родственной Corolla Levin — открытая оптика. Штатный AE86 сочетал атмосферный мотор 4A-GEU и задний привод. Прозвище «хати-року» буквально означает «восемь-шесть».</p>
+          <dl class="drift-story__specs" aria-label="Заводская Toyota Sprinter Trueno AE86">
+            <div><dt>Кузов</dt><dd>AE86</dd></div>
+            <div><dt>Заводской мотор</dt><dd>4A-GEU · 1,6 л</dd></div>
+            <div><dt>Привод</dt><dd>Задний</dd></div>
+          </dl>
+          <p>Личная машина менялась с годами. В обзоре 2016 года у неё уже были 1,8-литровый мотор сборки TEC-ART’S, сближенные передачи и доработанная подвеска. Это поздняя версия той же Trueno, по которой видно, как долго Цутия продолжал развивать знакомое шасси.</p>
+          <h2>Источники</h2>
+          <ul class="drift-story__sources">
+            <li><a href="https://global.toyota/en/newsroom/toyota/36254910.html">Toyota Gazoo Racing · заводская AE86</a></li>
+            <li><a href="https://www.24h-lemans.com/en/news/20-years-ago-the-1995-24-hours-of-le-mans-video-20783">24 Heures du Mans · итоги гонки 1995 года</a></li>
+            <li><a href="https://www.motortrend.com/reviews/1608-1986-toyota-sprinter-trueno-original-gangsta">MotorTrend · личная Trueno Цутии</a></li>
+          </ul>
+        </div>
       </div>
+      <nav class="drift-story__next" aria-label="Следующая статья">
+        <a href="manabu-orido.html">
+          <span class="drift-kicker">Следующая статья</span>
+          Манабу Оридо
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+      </nav>
     </article>
   </main>
 </body>

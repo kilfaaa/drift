@@ -1,7 +1,8 @@
 /* Offline shell: network first, cache as fallback. Weather APIs are never cached here. */
-const CACHE = "medvedovka-v11";
+const CACHE = "medvedovka-v13";
 const SHELL = [
-  "./", "index.html", "manifest.webmanifest", "photos/spot.jpg", "icons/icon-192.png", "crew/vault.json", "data/calibration.json",
+  "./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "crew/vault.json", "data/calibration.json",
+  "photos/skyline.jpg", "photos/spot.jpg", "photos/ae86.jpg", "photos/rs13.jpg", "photos/s14.jpg",
   "journal/journal.css", "journal/keiichi-tsuchiya.html", "journal/manabu-orido.html", "journal/yasuyuki-kazama.html",
   "journal/images/keiichi-tsuchiya-2008.jpg", "journal/images/manabu-orido-2000.jpg"
 ];

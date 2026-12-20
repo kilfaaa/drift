@@ -3,45 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0c0e">
+  <meta name="theme-color" content="#17181a">
   <meta name="description" content="Манабу Оридо, первый чемпион CARBOY Drift Contest GP, и ранний Nissan 180SX RS13.">
   <title>Манабу Оридо и Nissan 180SX · wetdrift</title>
   <link rel="icon" href="../icons/favicon-32.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Pinyon+Script&amp;display=swap">
   <link rel="stylesheet" href="journal.css">
 </head>
 <body class="drift-story-page">
   <main class="drift-story">
-    <a href="../#drift-journal">← Японский дрифт 90-х</a>
+    <nav class="story-nav" aria-label="Навигация по журналу">
+      <a class="section-tag" href="../#drift-journal"><span class="arrow" aria-hidden="true"></span> Журнал</a>
+      <a class="brand" href="../">wetdrift</a>
+      <span>02 / 03</span>
+    </nav>
     <article>
-      <header>
-        <p class="drift-kicker">Nissan 180SX RS13</p>
-        <h1>Манабу Оридо</h1>
-        <p class="drift-story__lead">Первый чемпион дрифт-турнира журнала CARBOY начинал на AE86. Когда его компания решила пересесть на одинаковые машины, выбор пал на новый тогда 180SX.</p>
+      <header class="drift-story__header">
+        <div>
+          <p class="drift-kicker">Nissan 180SX RS13</p>
+          <h1>Манабу Оридо</h1>
+          <p class="drift-story__lead">Первый чемпион дрифт-турнира журнала CARBOY начинал на AE86. Когда его компания решила пересесть на одинаковые машины, выбор пал на новый тогда 180SX.</p>
+        </div>
+        <div class="cover cover--rs13" aria-hidden="true">
+          <img src="../photos/rs13.jpg" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
+          <div class="cover-type"><span>180SX</span></div>
+          <span class="signature">Nissan</span>
+        </div>
       </header>
-      <figure>
-        <img class="drift-photo--orido" src="images/manabu-orido-2000.jpg" width="2811" height="1963" alt="Манабу Оридо на подиуме Fuji Speedway">
-        <figcaption>Манабу Оридо на подиуме монокубка Toyota Altezza в Фудзи, 2000 год. <a href="https://commons.wikimedia.org/wiki/File:Fuji_Raceway_2000.jpg">Фото Jsmallzzz</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
-      </figure>
-      <div class="drift-story__copy">
-        <h2>Из журнала в гонки</h2>
-        <p>Оридо вспоминал, что сначала выступал в джимхане. Затем он выиграл свой класс на дрифт-соревнованиях CARBOY и попал на страницы журнала. В 1990-м Оридо выиграл финал и стал первым гранд-чемпионом серии.</p>
-        <p>Там же он познакомился с Масааки Бандо, который судил соревнование. В следующем году Оридо вышел на старт Fuji Freshman, а в 1997-м взял титул GT300 на Nissan Silvia команды Bandoh. Путь от журнального турнира до титула занял семь лет.</p>
-        <h2>Зачем команде понадобился 180SX</h2>
-        <p>В интервью ENKEI Оридо рассказывал, что у друзей были разные машины, от Toyota AE86 до Mazda RX-7. Они решили перейти на одну платформу и выбрали только что вышедший 180SX. В Японии он появился в 1989 году. У раннего RS13 были подъёмные фары, кузов фастбэк и турбомотор CA18DET. Сзади Nissan использовал многорычажную подвеску.</p>
-        <dl class="drift-story__specs" aria-label="Заводской Nissan 180SX Type II 1990 года">
-          <div><dt>Кузов</dt><dd>RS13</dd></div>
-          <div><dt>Заводской мотор</dt><dd>CA18DET · 1,8 л</dd></div>
-          <div><dt>Привод</dt><dd>Задний</dd></div>
-        </dl>
-        <h2>Источники</h2>
-        <ul class="drift-story__sources">
-          <li><a href="https://www.enkei.co.jp/product/archives/humantalk/vol169/">ENKEI · интервью с Оридо о начале карьеры</a></li>
-          <li><a href="https://maxorido.com/team/max-orido-history/">MAX ORIDO · хронология выступлений</a></li>
-          <li><a href="https://www.nissan-global.com/EN/HERITAGE_COLLECTION/nissan_180SX_TYPE_II.html">Nissan Heritage · ранний 180SX Type II</a></li>
-        </ul>
-        <nav class="drift-story__next" aria-label="Следующая статья"><a href="yasuyuki-kazama.html">Дальше · Ясуюки Кадзама →</a></nav>
+      <div class="drift-story__content">
+        <figure>
+          <img class="drift-photo--orido" src="images/manabu-orido-2000.jpg" width="2811" height="1963" alt="Манабу Оридо на подиуме Fuji Speedway">
+          <figcaption>Манабу Оридо на подиуме монокубка Toyota Altezza в Фудзи, 2000 год. <a href="https://commons.wikimedia.org/wiki/File:Fuji_Raceway_2000.jpg">Фото Jsmallzzz</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+        </figure>
+        <div class="drift-story__copy">
+          <h2>Из журнала в гонки</h2>
+          <p>Оридо вспоминал, что сначала выступал в джимхане. Затем он выиграл свой класс на дрифт-соревнованиях CARBOY и попал на страницы журнала. В 1990-м Оридо выиграл финал и стал первым гранд-чемпионом серии.</p>
+          <p>Там же он познакомился с Масааки Бандо, который судил соревнование. В следующем году Оридо вышел на старт Fuji Freshman, а в 1997-м взял титул GT300 на Nissan Silvia команды Bandoh. Путь от журнального турнира до титула занял семь лет.</p>
+          <h2>Зачем команде понадобился 180SX</h2>
+          <p>В интервью ENKEI Оридо рассказывал, что у друзей были разные машины, от Toyota AE86 до Mazda RX-7. Они решили перейти на одну платформу и выбрали только что вышедший 180SX. В Японии он появился в 1989 году. У раннего RS13 были подъёмные фары, кузов фастбэк и турбомотор CA18DET. Сзади Nissan использовал многорычажную подвеску.</p>
+          <dl class="drift-story__specs" aria-label="Заводской Nissan 180SX Type II 1990 года">
+            <div><dt>Кузов</dt><dd>RS13</dd></div>
+            <div><dt>Заводской мотор</dt><dd>CA18DET · 1,8 л</dd></div>
+            <div><dt>Привод</dt><dd>Задний</dd></div>
+          </dl>
+          <h2>Источники</h2>
+          <ul class="drift-story__sources">
+            <li><a href="https://www.enkei.co.jp/product/archives/humantalk/vol169/">ENKEI · интервью с Оридо о начале карьеры</a></li>
+            <li><a href="https://maxorido.com/team/max-orido-history/">MAX ORIDO · хронология выступлений</a></li>
+            <li><a href="https://www.nissan-global.com/EN/HERITAGE_COLLECTION/nissan_180SX_TYPE_II.html">Nissan Heritage · ранний 180SX Type II</a></li>
+          </ul>
+        </div>
       </div>
+      <nav class="drift-story__next" aria-label="Следующая статья">
+        <a href="yasuyuki-kazama.html">
+          <span class="drift-kicker">Следующая статья</span>
+          Ясуюки Кадзама
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+      </nav>
     </article>
   </main>
 </body>

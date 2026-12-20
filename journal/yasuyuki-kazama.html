@@ -3,48 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0c0e">
+  <meta name="theme-color" content="#17181a">
   <meta name="description" content="Ясуюки Кадзама, команда Kazama Juku и дрифт-турнир Nissan Silvia S14 1998 года.">
   <title>Ясуюки Кадзама и Nissan Silvia S14 · wetdrift</title>
   <link rel="icon" href="../icons/favicon-32.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Pinyon+Script&amp;display=swap">
   <link rel="stylesheet" href="journal.css">
 </head>
 <body class="drift-story-page">
   <main class="drift-story">
-    <a href="../#drift-journal">← Японский дрифт 90-х</a>
+    <nav class="story-nav" aria-label="Навигация по журналу">
+      <a class="section-tag" href="../#drift-journal"><span class="arrow" aria-hidden="true"></span> Журнал</a>
+      <a class="brand" href="../">wetdrift</a>
+      <span>03 / 03</span>
+    </nav>
     <article>
-      <header>
-        <p class="drift-kicker">Nissan Silvia S14</p>
-        <h1>Ясуюки Кадзама</h1>
-        <p class="drift-story__lead">В 1998 году Кадзама участвовал в турнире, где у всех была одна модель — Silvia S14. Архив Video Option показывает, как выглядел этот дрифт за несколько лет до чемпионства Кадзамы в D1.</p>
+      <header class="drift-story__header">
+        <div>
+          <p class="drift-kicker">Nissan Silvia S14</p>
+          <h1>Ясуюки Кадзама</h1>
+          <p class="drift-story__lead">В 1998 году Кадзама участвовал в турнире, где у всех была одна модель — Silvia S14. Архив Video Option показывает, как выглядел этот дрифт за несколько лет до чемпионства Кадзамы в D1.</p>
+        </div>
+        <div class="cover cover--s14" aria-hidden="true">
+          <img src="../photos/s14.jpg" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
+          <div class="cover-type"><span>S14</span></div>
+          <span class="signature">Silvia</span>
+        </div>
       </header>
-      <figure>
-        <a href="https://www.flickr.com/photos/grungebob/2117771946/">
-          <img src="https://live.staticflickr.com/2134/2117771946_f471b08e2c_b.jpg" width="1024" height="683" alt="Nissan Silvia Ясуюки Кадзамы и Toyota Mark II Дайго Сайто в боксах">
-        </a>
-        <figcaption>Nissan Silvia Ясуюки Кадзамы и Toyota Mark II Дайго Сайто в боксах, 2006 год. <a href="https://www.flickr.com/photos/grungebob/2117771946/">Фото Topher.Pettit на Flickr</a></figcaption>
-      </figure>
-      <div class="drift-story__copy">
-        <h2>От командного дрифта к турниру S14</h2>
-        <p>В 1997-м Kazama Juku выиграла командный зачёт регионального Ikaten в Тюбу. Ikaten проводился с 1989 года и давал местным командам возможность выступить на одной площадке. Год спустя Кадзама вышел на старт турнира S14 вместе с Нобутэру Танигути, Нобусигэ Кумакубо и Манабу Оридо.</p>
-        <p>Video Option сохранил записи турнира. Их интересно смотреть как срез сцены конца 90-х. Все выступают на одной модели, поэтому проще заметить, как по-разному пилоты выбирают траекторию и перекладывают машины между поворотами.</p>
-        <h2>Что представляла собой Silvia S14</h2>
-        <p>Nissan выпустил S14 осенью 1993 года. Новое купе стало шире предшественницы S13. У заводской Silvia K’s Type S был двухлитровый турбомотор SR20DET и многорычажная задняя подвеска. Характеристики ниже относятся к заводской версии из коллекции Nissan.</p>
-        <dl class="drift-story__specs" aria-label="Заводской Nissan Silvia K’s Type S 1994 года">
-          <div><dt>Кузов</dt><dd>S14</dd></div>
-          <div><dt>Заводской мотор</dt><dd>SR20DET · 2,0 л</dd></div>
-          <div><dt>Привод</dt><dd>Задний</dd></div>
-        </dl>
-        <h2>Источники</h2>
-        <ul class="drift-story__sources">
-          <li><a href="https://www.youtube.com/watch?v=qUehEX_AgnQ">Video Option · полуфиналы и финал турнира S14 1998 года</a></li>
-          <li><a href="https://www.d1gp.co.jp/08_dvd/db2017/d113.html">D1 Grand Prix · история Ikaten</a></li>
-          <li><a href="https://en.wikipedia.org/wiki/Yasuyuki_Kazama">Хронология выступлений Ясуюки Кадзамы</a></li>
-          <li><a href="https://www.nissan-global.com/EN/HERITAGE_COLLECTION/silvia_ks_s14.html">Nissan Heritage · Silvia K’s Type S</a></li>
-        </ul>
-        <nav class="drift-story__next" aria-label="К подборке"><a href="../#drift-journal">← Все статьи о японском дрифте 90-х</a></nav>
+      <div class="drift-story__content">
+        <figure>
+          <a href="https://www.flickr.com/photos/grungebob/2117771946/">
+            <img src="https://live.staticflickr.com/2134/2117771946_f471b08e2c_b.jpg" width="1024" height="683" alt="Nissan Silvia Ясуюки Кадзамы и Toyota Mark II Дайго Сайто в боксах">
+          </a>
+          <figcaption>Nissan Silvia Ясуюки Кадзамы и Toyota Mark II Дайго Сайто в боксах, 2006 год. <a href="https://www.flickr.com/photos/grungebob/2117771946/">Фото Topher.Pettit на Flickr</a></figcaption>
+        </figure>
+        <div class="drift-story__copy">
+          <h2>От командного дрифта к турниру S14</h2>
+          <p>В 1997-м Kazama Juku выиграла командный зачёт регионального Ikaten в Тюбу. Ikaten проводился с 1989 года и давал местным командам возможность выступить на одной площадке. Год спустя Кадзама вышел на старт турнира S14 вместе с Нобутэру Танигути, Нобусигэ Кумакубо и Манабу Оридо.</p>
+          <p>Video Option сохранил записи турнира. Их интересно смотреть как срез сцены конца 90-х. Все выступают на одной модели, поэтому проще заметить, как по-разному пилоты выбирают траекторию и перекладывают машины между поворотами.</p>
+          <h2>Что представляла собой Silvia S14</h2>
+          <p>Nissan выпустил S14 осенью 1993 года. Новое купе стало шире предшественницы S13. У заводской Silvia K’s Type S был двухлитровый турбомотор SR20DET и многорычажная задняя подвеска. Характеристики ниже относятся к заводской версии из коллекции Nissan.</p>
+          <dl class="drift-story__specs" aria-label="Заводской Nissan Silvia K’s Type S 1994 года">
+            <div><dt>Кузов</dt><dd>S14</dd></div>
+            <div><dt>Заводской мотор</dt><dd>SR20DET · 2,0 л</dd></div>
+            <div><dt>Привод</dt><dd>Задний</dd></div>
+          </dl>
+          <h2>Источники</h2>
+          <ul class="drift-story__sources">
+            <li><a href="https://www.youtube.com/watch?v=qUehEX_AgnQ">Video Option · полуфиналы и финал турнира S14 1998 года</a></li>
+            <li><a href="https://www.d1gp.co.jp/08_dvd/db2017/d113.html">D1 Grand Prix · история Ikaten</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Yasuyuki_Kazama">Хронология выступлений Ясуюки Кадзамы</a></li>
+            <li><a href="https://www.nissan-global.com/EN/HERITAGE_COLLECTION/silvia_ks_s14.html">Nissan Heritage · Silvia K’s Type S</a></li>
+          </ul>
+        </div>
       </div>
+      <nav class="drift-story__next" aria-label="К подборке">
+        <a href="../#drift-journal">
+          <span class="drift-kicker">Все статьи</span>
+          Дрифт 90-х
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+      </nav>
     </article>
   </main>
 </body>
