@@ -1,8 +1,9 @@
 /* Offline shell: network first, cache as fallback. Weather APIs are never cached here. */
-const CACHE = "medvedovka-v14";
+const CACHE = "medvedovka-v15";
+const COVER = new URL("photos/vaz-2105.jpg?v=15", self.registration.scope);
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "crew/vault.json", "data/calibration.json",
-  "photos/vaz-2105.jpg", "photos/spot.jpg", "photos/ae86.jpg", "photos/rs13.jpg", "photos/s14.jpg",
+  COVER.href, "photos/spot.jpg", "photos/ae86.jpg", "photos/rs13.jpg", "photos/s14.jpg",
   "journal/journal.css?v=14", "journal/keiichi-tsuchiya.html", "journal/manabu-orido.html", "journal/yasuyuki-kazama.html",
   "journal/images/keiichi-tsuchiya-2008.jpg", "journal/images/manabu-orido-2000.jpg"
 ];
@@ -10,7 +11,7 @@ async function installShell() {
   const cache = await caches.open(CACHE);
   // Revalidate the documents and their stylesheet together before retiring the old cache.
   await Promise.all(SHELL.map(async path => {
-    if (path === "./" || /\.(html|css)(\?|$)/.test(path)) {
+    if (path === COVER.href || path === "./" || /\.(html|css)(\?|$)/.test(path)) {
       await cache.add(new Request(path, {cache: "reload"}));
     } else {
       await cache.add(path).catch(() => null);
@@ -29,6 +30,13 @@ self.addEventListener("fetch", e => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (!url.href.startsWith(self.registration.scope)) return;
+  // Even an older page requesting the unversioned photo must use the retouched cover.
+  if (url.pathname === COVER.pathname) {
+    e.respondWith(caches.open(CACHE).then(async cache =>
+      (await cache.match(COVER.href)) || fetch(COVER.href)
+    ));
+    return;
+  }
   const documentRequest = req.mode === "navigate";
   const style = req.destination === "style" || url.pathname.endsWith(".css");
   // Keep release identifiers for styles, but not timestamps used by the forecast.
