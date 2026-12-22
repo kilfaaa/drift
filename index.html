@@ -15,10 +15,48 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="photos/skyline.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Pinyon+Script&amp;display=swap">
-<link rel="stylesheet" href="journal/journal.css">
+<link rel="preload" as="image" href="photos/vaz-2105.jpg">
+<link rel="stylesheet" media="print" onload="this.onload=null;this.media='all'" href="https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Pinyon+Script&amp;display=swap">
+<link rel="stylesheet" href="journal/journal.css?v=14">
 <style>
+/* Keep the weather page readable even if the journal stylesheet is offline or stale.
+   Low specificity lets the shared theme override these critical defaults. */
+:where(html) {
+  --bg: #17181a;
+  --ivory: #faeee1;
+  --mist: #fffcf5;
+  --fg: #f9f6f1;
+  --muted: #c1c0c2;
+  --line: #ffffff36;
+  --lamp: #ffcfad;
+  --f-body: Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-display: Inter, Arial, sans-serif;
+  --radius: clamp(20px, 2.4vw, 48px);
+  --inset: clamp(18px, 5vw, 102px);
+  --gutter: clamp(6px, .6vw, 12px);
+  color-scheme: dark;
+}
+* {box-sizing: border-box}
+:where(body) {
+  margin: 0;
+  padding: var(--gutter) 6px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 15px/1.55 var(--f-body);
+}
+:where(a) {color: inherit}
+:where(img) {max-width: 100%; height: auto}
+:where(.signature) {font: 400 1em/1 "Pinyon Script", "Snell Roundhand", cursive; color: var(--mist)}
+:where(.section-tag) {
+  display: inline-flex;
+  border: 1px solid #ffffff96;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font: 700 12px/1.35 var(--f-body);
+  text-transform: uppercase;
+}
+:where(.drift-journal) {padding: var(--inset)}
+:where(.drift-card) {display: block}
 :root {
   --go: #b6dfcf;
   --maybe: #ffd08c;
@@ -90,45 +128,53 @@ h1, h2, h3 {margin: 0; text-wrap: balance}
 .btn.ghost:hover {color: var(--lamp)}
 .btn[disabled] {opacity: .5; cursor: not-allowed}
 
-/* The sky, the lettering and the roofline share the photograph's 3:2 coordinates. */
+/* Frame (17, 635)–(867, 1280) of the portrait. Keep both rooflines and the
+   lettering in the same coordinate space, independent of the viewport height. */
 .hero {
-  --scene-top: clamp(-5cqw, 100svh - 66.67cqw, 0px);
+  --scene-top: max(0px, 96px - 8.25cqw);
   position: relative;
   isolation: isolate;
   container-type: inline-size;
-  background: #232325;
+  background: #252529;
   color: var(--mist);
   border-radius: var(--radius);
   overflow: hidden;
 }
 .hero-scene {
   position: absolute;
-  inset: max(var(--scene-top), 96px - 12cqw) 0 auto;
-  aspect-ratio: 3 / 2;
-  background: linear-gradient(180deg, #15191d66, #312f2d10 60%, #130f0a52), url("photos/skyline.jpg") center / cover;
+  inset: var(--scene-top) 0 auto;
+  aspect-ratio: 850 / 645;
+  background:
+    radial-gradient(ellipse 14% 18% at 101% 25%, #14151af2, #17161b70 63%, transparent),
+    linear-gradient(180deg, #15171dda, #20202591 22%, #1a18161a 40%, #20191612 62%, #19181ae6 93%),
+    linear-gradient(90deg, #17161944, transparent 30% 85%, #17161944),
+    url("photos/vaz-2105.jpg") 15.455% bottom / 112.9412% auto no-repeat;
+  mask-image: linear-gradient(black 85%, transparent);
 }
 .hero-lettering {
   position: absolute;
   inset: 0;
-  clip-path: polygon(0 0, 100% 0, 100% 51%, 69% 51%, 65% 45.9%, 62.3% 43%,
-    60% 41.8%, 56% 41.1%, 50% 40.55%, 44% 40.7%, 39% 41.25%, 36% 41.76%,
-    34.65% 42.38%, 30.72% 46.14%, 23% 46.31%, 17.1% 46.75%, 16% 47.1%,
-    15.4% 48%, 15.12% 51.8%, 0 51.8%);
+  clip-path: polygon(0.00% 0.00%, 100.00% 0.00%, 100.00% 19.84%, 97.29% 19.84%, 95.53% 20.00%,
+    94.12% 20.31%, 92.94% 21.71%, 91.29% 24.34%, 90.47% 25.89%, 88.47% 25.43%,
+    85.88% 25.27%, 81.29% 25.43%, 77.65% 25.74%, 75.88% 26.05%, 74.71% 26.36%,
+    74.00% 26.98%, 73.06% 29.46%, 72.24% 32.40%, 68.94% 35.04%, 64.59% 37.52%,
+    63.53% 32.09%, 62.71% 30.85%, 61.06% 29.92%, 59.41% 29.46%, 56.35% 29.15%,
+    52.94% 28.99%, 49.18% 28.99%, 45.65% 29.30%, 42.12% 29.92%, 39.18% 30.54%,
+    36.24% 31.32%, 34.94% 31.94%, 34.00% 32.87%, 31.76% 36.74%, 0.00% 36.74%);
 }
 .hero-word {
   position: absolute;
-  top: 21.7%;
+  top: 8.55cqw;
   width: 100%;
   text-align: center;
   font: 600 17.95cqw/1 'Inter', Arial, sans-serif;
   letter-spacing: -.061em;
   padding-right: .061em;
   color: var(--ivory);
-  transform: scaleY(1.15);
 }
 .hero-meta {
   position: absolute;
-  top: 20%;
+  top: 7.65cqw;
   inset-inline: 8%;
   display: flex;
   justify-content: space-between;
@@ -138,19 +184,20 @@ h1, h2, h3 {margin: 0; text-wrap: balance}
 }
 .spot-name {
   position: absolute;
-  right: 6%;
-  top: 52.3%;
-  font-size: 8.25cqw;
+  right: 5%;
+  top: 37cqw;
+  font-size: 7.35cqw;
+  text-shadow: 0 2px 10px #211d1c, 0 0 36px #211d1caa;
 }
 .hero-in {
   position: relative;
   z-index: 2;
-  min-height: max(580px, clamp(56cqw, 100svh - 16px, 65cqw));
+  min-height: calc(var(--scene-top) + max(61.7cqw, 54cqw + 110px));
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: clamp(22px, 3cqw, 54px) 3cqw 3.2cqw;
-  background: linear-gradient(0deg,#0f0f10a8, transparent 26%);
+  padding: clamp(20px, 2.2cqw, 44px) 3cqw 2.3cqw;
+  background: linear-gradient(0deg, #0f0f10c4, transparent 19%);
 }
 .hero a, .hero button {color: inherit}
 .hero :focus-visible {outline: 2px solid white;outline-offset: 3px}
@@ -196,9 +243,10 @@ h1, h2, h3 {margin: 0; text-wrap: balance}
 .spots [aria-selected="true"] b.maybe::before {background:#90601c}
 .hero-bottom {
   display: flex;
+  flex-direction: row-reverse;
   justify-content: space-between;
   align-items: flex-end;
-  padding-inline: 5cqw;
+  padding-inline: 2cqw;
   gap:24px;
 }
 .timer-card {
@@ -218,13 +266,13 @@ h1, h2, h3 {margin: 0; text-wrap: balance}
   content:"";
   position:absolute;
   bottom:100%;
-  left:30%;
+  left:12%;
   width:1px;
-  height:clamp(25px, 4.2cqw, 96px);
+  height:var(--stem, 2.5cqw);
   background:#fffcf589;
 }
 .timer-card::after {
-  margin-bottom:clamp(25px, 4.2cqw, 96px);
+  margin-bottom:var(--stem, 2.5cqw);
   transform:translateX(-50%);
   width:7px;
   height:7px;
@@ -247,9 +295,9 @@ h1, h2, h3 {margin: 0; text-wrap: balance}
 .timer-label {font-size:clamp(13px, 1cqw, 18px);line-height:1.55;overflow-wrap:anywhere}
 .timer-label::first-letter {text-transform: uppercase}
 .timer-label b,.timer.now {color:#ffebd9}
-.hero-links {text-align:right}
+.hero-links {text-align:left}
 .hero-links a {display:block;text-underline-offset:4px}
-.hero-links .read-forecast {display:flex;justify-content:flex-end}
+.hero-links .read-forecast {display:flex}
 .gate {width:clamp(308px, 24cqw, 440px);display:grid;gap:12px}
 .gate-row {display:flex;padding:5px;border:1px solid #fffcf591;border-radius:40px;background:#1a1a1a57;backdrop-filter:blur(14px)}
 .gate input {
@@ -273,6 +321,24 @@ h1, h2, h3 {margin: 0; text-wrap: balance}
 .gate .msg:empty {display:none}
 body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!important}
 
+/* Use the open road beside the front wheel on shorter laptop screens. */
+@media (min-width:1180px) and (min-aspect-ratio: 33/20) {
+  .hero-in {min-height:max(55cqw, 100svh - 2 * var(--gutter)); padding-bottom:1.75cqw}
+  .hero-bottom {justify-content:flex-start; padding-inline:0; gap:1.9cqw}
+  .spot-name {font-size:6.2cqw; top:35.6cqw; right:4%}
+  .timer-card {padding:1.15cqw; width:24cqw; gap:.65cqw; border-radius:1.2cqw}
+  .timer-card::before, .timer-card::after {display:none}
+  .timer {font-size:2.65cqw}
+  .timer-label {font-size:max(12px,.9cqw)}
+  .gate {width:20.5cqw; gap:6px}
+  .gate input {padding-inline:6px}
+  .gate .btn {padding:10px 16px}
+  .hero-links {text-align:right}
+  .hero-links .read-forecast {justify-content:flex-end}
+}
+@media (max-width:1180px) {
+  .hero-scene {mask-image:linear-gradient(transparent, black 8% 85%, transparent)}
+}
 @media (max-width:1080px) {
   .hero-in {padding-inline:3.2cqw}
   .hero-bottom {padding-inline:1.5cqw}
@@ -283,21 +349,16 @@ body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!importa
   .hero-meta {font-size:12px}
 }
 @media (max-width:900px) {
-  .hero {--scene-top:42px}
-  .hero-in {min-height:calc(65cqw + 108px)}
   .hero-bottom {padding-inline:0}
   .crew-name {font-size:15px}
   .crew-name::before {zoom:.7}
-  .hero {background:linear-gradient(#454851, #232325 75%)}
-  .hero-scene {mask-image:linear-gradient(transparent, black 14% 82%, transparent)}
-  .hero-in {background:linear-gradient(0deg,#0f0f1052, transparent 26%)}
-  .spot-name {top:50%}
+  .timer-card {--stem:1.8cqw}
 }
 @media (max-width:740px) {
-  .hero {--scene-top:130px}
-  .hero-in {padding:22px 5cqw 26px;min-height:auto;gap:calc(65cqw + 4px)}
-  .hero-scene {mask-image:linear-gradient(transparent, black 13% 84%, transparent)}
-  .hero-meta {font-size:clamp(10px, 2.5cqw, 13px);top:15.5%;inset-inline:6%}
+  .hero {--scene-top:140px}
+  .hero-in {padding:22px 5cqw 26px;min-height:auto;gap:calc(63cqw + 22px)}
+  .hero-scene {mask-image:linear-gradient(transparent, black 10% 78%, transparent)}
+  .hero-meta {font-size:clamp(10px, 2.5cqw, 13px);top:4cqw;inset-inline:6%}
   .crew {grid-template-columns:1fr auto;row-gap:19px}
   .crew-name {grid-row:1;font-size:18px}
   #crewName {max-width:33cqw}
@@ -306,10 +367,10 @@ body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!importa
   .arrow {width:22px}
   .spots {grid-column:1/-1;justify-content:space-between;gap:5px}
   .spots button {padding:6px 3px;flex:auto;min-width:0;font-size:clamp(9px, 2.5cqw, 12px);min-height:42px}
-  .spot-name {top:65%;font-size:12cqw;right:5.5%}
+  .spot-name {top:43cqw;font-size:10.5cqw;right:5.5%}
   .hero-bottom {flex-direction:column;align-items:center;gap:23px}
   .timer-card, .gate, .hero-links {width:100%;max-width:450px}
-  .timer-card {padding:16px 5cqw;gap:12px}
+  .timer-card {--stem:7cqw;padding:16px 5cqw;gap:12px}
   .timer-card::before, .timer-card::after {left:16%}
   .timer {font-size:clamp(28px, 9.5cqw, 48px)}
   .timer small {font-size:clamp(8px,2.4cqw,11px)}
@@ -323,23 +384,28 @@ body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!importa
 
 /* Evening overview */
 .tonight {
-  background: linear-gradient(95deg, #121417da, #292b3373 64%, #1b1e2382),
-    url("photos/spot.jpg") center 74% / cover;
+  background: linear-gradient(95deg, #121417e8, #23252da1 64%, #1b1e2382),
+    #202228 url("photos/spot.jpg") center 74% / cover;
 }
 .evening-head {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 20px;
+  gap: 0 20px;
 }
-.evening-head .signature {font-size: clamp(48px, 7vw, 170px)}
+.evening-head .section-tag {justify-self: start}
+.evening-head .signature {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  font-size: clamp(46px, 6.5vw, 135px);
+}
 .tonight .big {
   display: flex;
   align-items: center;
-  gap: .22em;
-  margin-block: .17em;
-  font-size: clamp(46px, 8vw, 165px);
+  gap: .26em;
+  margin-block: .24em;
+  font-size: clamp(42px, 6.4vw, 128px);
+  letter-spacing: -.04em;
 }
 .big, .pill {--state: var(--dry)}
 .go {--state: var(--go)}
@@ -557,9 +623,9 @@ body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!importa
   .wrap h2, .wrap #meet h2 {font-size: clamp(28px, 7.5vw, 48px)}
   .coords {font-size: 5.7vw}
   .wrap .spot {background-position: center}
-  .evening-head {gap: 8px 12px}
-  .evening-head .signature {font-size: clamp(30px, 8vw, 56px)}
-  .tonight .big {font-size: clamp(37px, 10.2vw, 66px); margin-block: .45em}
+  .evening-head {column-gap: 8px}
+  .evening-head .signature {grid-row: 1; font-size: clamp(23px, 7vw, 50px)}
+  .tonight .big {grid-column: 1/-1; font-size: min(10vw, 66px); margin-block: .5em .4em}
   .tonight .section-tag {font-size: 9px; padding-inline: 10px}
   .chip {padding: 7px 12px; font-size: 12px}
   .soon {padding: 16px; gap: 14px}
@@ -581,6 +647,11 @@ body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!importa
   .meet-date {display: flex; width: fit-content; gap: 10px; padding: 8px 14px}
   .meet-date .d {font-size: 24px; order: -1}
   .meet-row .btn {padding: 12px 16px}
+}
+@media (max-width: 530px) {
+  .hero-stats {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px}
+  .chip {justify-content: center; padding-inline: 5px}
+  .chip:has(.countdown), .chip.warn {grid-column: 1/-1}
 }
 @media (max-width: 420px) {
   .wrap .spot .btn {width: 100%}
@@ -662,10 +733,8 @@ body.locked main,body.locked .priv,body:not(.locked) .gate {display:none!importa
 
   <section class="tonight" id="tonight" aria-labelledby="verdict-big">
     <div class="evening-head">
-      <div>
-        <div class="section-tag" id="verdictLabel">Сегодня после 20:00</div>
-        <h2 class="big wait" id="verdict-big">Ждём прогноз</h2>
-      </div>
+      <div class="section-tag" id="verdictLabel">Сегодня после 20:00</div>
+      <h2 class="big wait" id="verdict-big">Ждём прогноз</h2>
       <span class="signature" id="eveningSpot">Medvedovka</span>
     </div>
     <p id="verdictText">Загружаем осадки по точке спота.</p>
