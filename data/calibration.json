@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-11-18",
-   "pct": 94,
-   "wet": false,
-   "src": "era5"
-  },
-  {
    "date": "2026-11-19",
    "pct": 100,
    "wet": true,
@@ -237,12 +231,18 @@
    "pct": 28,
    "wet": false,
    "src": "era5"
+  },
+  {
+   "date": "2026-12-18",
+   "pct": 0,
+   "wet": false,
+   "src": "era5"
   }
  ],
  "verified": {
-  "n": 47,
-  "hits": 42,
-  "days": 56,
+  "n": 48,
+  "hits": 43,
+  "days": 57,
   "spot": 1
  },
  "spots": {
@@ -306,12 +306,6 @@
     "2026-12-16"
    ],
    "journal": [
-    {
-     "date": "2026-11-18",
-     "pct": 60,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-19",
      "pct": 100,
@@ -485,12 +479,18 @@
      "pct": 9,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-18",
+     "pct": 0,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 45,
-    "hits": 38,
-    "days": 51,
+    "n": 46,
+    "hits": 39,
+    "days": 52,
     "spot": 0
    },
    "ens_share": 0.9
@@ -555,12 +555,6 @@
     "2026-12-10"
    ],
    "journal": [
-    {
-     "date": "2026-11-18",
-     "pct": 47,
-     "wet": false,
-     "src": "era5"
-    },
     {
      "date": "2026-11-19",
      "pct": 100,
@@ -734,12 +728,18 @@
      "pct": 1,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-18",
+     "pct": 0,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 34,
-    "hits": 33,
-    "days": 41,
+    "n": 35,
+    "hits": 34,
+    "days": 42,
     "spot": 0
    },
    "ens_share": 0.7
@@ -804,12 +804,6 @@
     "2026-12-11"
    ],
    "journal": [
-    {
-     "date": "2026-11-18",
-     "pct": 62,
-     "wet": true,
-     "src": "era5"
-    },
     {
      "date": "2026-11-19",
      "pct": 100,
@@ -983,12 +977,18 @@
      "pct": 23,
      "wet": false,
      "src": "era5"
+    },
+    {
+     "date": "2026-12-18",
+     "pct": 0,
+     "wet": false,
+     "src": "era5"
     }
    ],
    "verified": {
-    "n": 34,
-    "hits": 34,
-    "days": 40,
+    "n": 35,
+    "hits": 35,
+    "days": 41,
     "spot": 0
    },
    "ens_share": 0.9
