@@ -59,12 +59,6 @@
  ],
  "journal": [
   {
-   "date": "2026-11-23",
-   "pct": 46,
-   "wet": true,
-   "src": "era5"
-  },
-  {
    "date": "2026-11-24",
    "pct": 12,
    "wet": false,
@@ -237,13 +231,19 @@
    "pct": 0,
    "wet": false,
    "src": "era5"
+  },
+  {
+   "date": "2026-12-27",
+   "pct": 90,
+   "wet": true,
+   "src": "spot"
   }
  ],
  "verified": {
-  "n": 51,
-  "hits": 46,
-  "days": 61,
-  "spot": 1
+  "n": 52,
+  "hits": 47,
+  "days": 62,
+  "spot": 2
  },
  "spots": {
   "krasnaya": {
