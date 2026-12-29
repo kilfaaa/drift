@@ -1,11 +1,13 @@
 {
- "at": "2026-12-29T11:10",
- "updates": [],
+ "at": "2026-12-29T13:37",
+ "updates": [
+  "poll_answer:-:"
+ ],
  "mode": "auto",
  "slot": "noon",
  "telegram": true,
  "vault": true,
- "worker": "ok, 0 обновл.",
+ "worker": "ok, 1 обновл.",
  "chat": true,
  "evenings": 14,
  "evenings_krasnaya": 14,
