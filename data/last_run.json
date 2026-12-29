@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T08:37",
+ "at": "2026-12-29T09:07",
  "updates": [],
  "mode": "auto",
  "slot": "collect",
@@ -13,5 +13,12 @@
  "evenings_stk": 14,
  "det": 8,
  "ens": 4,
- "errors": []
+ "errors": [
+  "api.open-meteo.com: URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "api.open-meteo.com: URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "ensemble-api.open-meteo.com: URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "api.open-meteo.com: HTTP 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+  "api.open-meteo.com: HTTP 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+  "api.open-meteo.com: URLError <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
