@@ -197,17 +197,22 @@
    "date": "2026-12-29",
    "kind": "truth",
    "spot": "medvedovka"
+  },
+  "5305559318198754532": {
+   "date": "2026-12-30",
+   "kind": "weather",
+   "spot": "krasnaya"
   }
  },
  "joke_n": 8,
  "joke_rot": 65,
  "joke_win": "2026-11-15-2",
- "fc_at": "2026-12-30T10:07+03:00",
+ "fc_at": "2026-12-30T11:07+03:00",
  "logged_spots": {
-  "medvedovka": "2026-12-29",
-  "krasnaya": "2026-12-29",
-  "mega": "2026-12-29",
-  "stk": "2026-12-29"
+  "medvedovka": "2026-12-30",
+  "krasnaya": "2026-12-30",
+  "mega": "2026-12-30",
+  "stk": "2026-12-30"
  },
  "truth_asked": [
   "2026-11-04",
@@ -231,6 +236,6 @@
   "2026-12-29"
  ],
  "heads_up": "2026-12-30",
- "winter_note": "2026-12-16-medvedovka",
+ "winter_note": "2026-12-30-medvedovka",
  "cancelled": "2026-12-16"
 }
